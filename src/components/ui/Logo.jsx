@@ -15,15 +15,26 @@ export default function Logo({ className = '', showText = true }) {
         className="shrink-0"
         aria-hidden="true"
       >
-        <rect x="14" y="8" width="36" height="48" rx="5" fill={`url(#${gradientId})`} />
-        <path d="M38 8 L50 20 L38 20 Z" fill="white" opacity="0.35" />
-        <rect x="22" y="26" width="20" height="2.5" rx="1" fill="white" opacity="0.85" />
-        <rect x="22" y="32" width="14" height="2" rx="1" fill="white" opacity="0.55" />
-        <rect x="22" y="37" width="16" height="2" rx="1" fill="white" opacity="0.55" />
-        <rect x="22" y="44" width="20" height="2.5" rx="1" fill="white" opacity="0.75" />
+        {/* Invoice sheet */}
+        <rect x="12" y="8" width="40" height="48" rx="6" fill={`url(#${gradientId})`} />
+        {/* Header bar */}
+        <rect x="12" y="8" width="40" height="12" rx="6" fill="white" opacity="0.2" />
+        <rect x="12" y="14" width="40" height="6" fill="white" opacity="0.2" />
+        {/* Invoice label dash */}
+        <rect x="18" y="12" width="14" height="2.5" rx="1.2" fill="white" opacity="0.95" />
+        {/* Line items */}
+        <rect x="18" y="26" width="18" height="2" rx="1" fill="white" opacity="0.7" />
+        <rect x="40" y="26" width="8" height="2" rx="1" fill="white" opacity="0.55" />
+        <rect x="18" y="32" width="16" height="2" rx="1" fill="white" opacity="0.55" />
+        <rect x="40" y="32" width="8" height="2" rx="1" fill="white" opacity="0.45" />
+        {/* Total strip + dollar mark */}
+        <rect x="18" y="40" width="28" height="10" rx="3" fill="white" opacity="0.95" />
         <path
-          d="M50 10 L51.5 6 L53 10 L57 11.5 L53 13 L51.5 17 L50 13 L46 11.5 Z"
-          fill="#10b981"
+          d="M32 42.2v1.1m0 5.4v1.1M29.4 44.2c.5-.7 1.4-1.1 2.6-1.1 1.6 0 2.7.7 2.7 1.9 0 1.1-.8 1.6-2.2 2l-1.4.4c-1.5.4-2.3 1-2.3 2.2 0 1.3 1.2 2.1 3 2.1 1.3 0 2.3-.4 2.9-1.2"
+          stroke="#059669"
+          strokeWidth="1.6"
+          strokeLinecap="round"
+          fill="none"
         />
         <defs>
           <linearGradient
