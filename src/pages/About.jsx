@@ -4,8 +4,7 @@ import AnimateOnScroll from '../components/ui/AnimateOnScroll';
 import SectionHeading from '../components/ui/SectionHeading';
 
 export default function About() {
-  useDocumentTitle(
-    'About',
+  useDocumentTitle('About',
     "Learn about InvoiceBuddy's mission to make clean, professional invoicing accessible to every freelancer and small business through AI."
   );
 

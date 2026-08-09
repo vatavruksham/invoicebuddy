@@ -6,8 +6,7 @@ import Button from '../components/ui/Button';
 import { ArrowRight } from 'lucide-react';
 
 export default function Features() {
-  useDocumentTitle(
-    'Features',
+  useDocumentTitle('Features',
     "Explore InvoiceBuddy AI invoicing features — line items, templates, tax calculation, PDF export, client save, and payment notes."
   );
 
