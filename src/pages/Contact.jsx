@@ -83,10 +83,10 @@ export default function Contact() {
               <span className="text-sm text-ink-soft">
                 Or email us directly at{' '}
                 <a
-                  href="mailto:support@invoicebuddy.ai"
+                  href="mailto:support@invoicebuddy.help"
                   className="text-primary font-medium hover:underline"
                 >
-                  support@invoicebuddy.ai
+                  support@invoicebuddy.help
                 </a>
               </span>
             </div>
